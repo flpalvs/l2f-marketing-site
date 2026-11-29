@@ -337,7 +337,7 @@ p { margin: 0; }
 }
 /* Editorial offset rhythm — breaks the grid monotony without a scroller */
 @media (min-width: 901px) {
-  .identity-tile:nth-child(2), .identity-tile:nth-child(5) { margin-top: 2.25rem; }
+  .identity-tile:nth-child(3n+2) { margin-top: 2.25rem; }
   .identity-tile:nth-child(3) { margin-top: -1rem; }
 }
 .identity-card.work__item {
@@ -519,7 +519,6 @@ p { margin: 0; }
   border: 1px solid var(--line); border-radius: var(--radius); cursor: default;
   transition: box-shadow .3s var(--ease), border-color .3s var(--ease);
 }
-a.brand-card { cursor: pointer; }
 .brand-card:hover {
   box-shadow: 0 20px 36px -24px rgba(12, 18, 32, 0.22);
   border-color: var(--line-strong);
@@ -528,12 +527,6 @@ a.brand-card { cursor: pointer; }
 .brand-card__logo img {
   display: block; max-width: 240px; height: 64px; width: auto; object-fit: contain;
 }
-.brand-card__insta {
-  position: absolute; top: 10px; right: 10px; width: 28px; height: 28px; border-radius: 50%;
-  display: grid; place-items: center; color: var(--ink-faint); background: var(--paper-2);
-  transition: background .3s var(--ease), color .3s var(--ease);
-}
-.brand-card:hover .brand-card__insta { background: var(--blue); color: #fff; }
 
 /* ============================================================
    SERVICES
